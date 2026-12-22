@@ -1,10 +1,16 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"mediaspoiler-desc": "او میڈیا لکاوو جیہڑا پڑھݨ آلیاں کوں بے آرام کر سڳدے",
 	"mediaspoiler-viewmedia": "میڈیا ݙیکھو",
+	"mediaspoiler-pref-label": "میڈیا ݙکھاوݨ",
+	"mediaspoiler-pref-help": "ایہ اختیار صرف فریم کیتے میڈیا تے اثر کریندے۔ ٻیا میڈیا متاثر کائنی تھیندا۔",
+	"mediaspoiler-pref-hidemarked": "حساس نشان کیتا میڈیا لکاوو",
 	"mediaspoiler-pref-showall": "سارے میڈیا ݙکھاؤ",
-	"mediaspoiler-pref-hideall": "سارے میڈیا لُکاؤ"
+	"mediaspoiler-pref-hideall": "سارے میڈیا لُکاؤ",
+	"mediaspoiler-pref-noimg": "میڈیا لوڈ کائنی کرو، صرف میڈیا تفصیل صفحیاں دے لنک ݙیکھو"
 }
